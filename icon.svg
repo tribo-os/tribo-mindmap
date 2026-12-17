@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" fill="none">
+  <defs>
+    <linearGradient id="mm-bg" x1="0" y1="0" x2="128" y2="128" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#1e1b4b"/>
+      <stop offset="100%" stop-color="#0f172a"/>
+    </linearGradient>
+  </defs>
+  <rect x="4" y="4" width="120" height="120" rx="26" fill="url(#mm-bg)" stroke="#6366f1" stroke-width="2"/>
+  <!-- Ramos curvos -->
+  <path d="M64 64 C44 64, 44 36, 28 36" stroke="#38bdf8" stroke-width="4" stroke-linecap="round"/>
+  <path d="M64 64 C44 64, 44 92, 28 92" stroke="#34d399" stroke-width="4" stroke-linecap="round"/>
+  <path d="M64 64 C84 64, 84 36, 100 36" stroke="#f472b6" stroke-width="4" stroke-linecap="round"/>
+  <path d="M64 64 C84 64, 84 92, 100 92" stroke="#fbbf24" stroke-width="4" stroke-linecap="round"/>
+  <!-- Nós folhas -->
+  <circle cx="26" cy="36" r="10" fill="#38bdf8"/>
+  <circle cx="26" cy="92" r="10" fill="#34d399"/>
+  <circle cx="102" cy="36" r="10" fill="#f472b6"/>
+  <circle cx="102" cy="92" r="10" fill="#fbbf24"/>
+  <!-- Nó central -->
+  <rect x="44" y="50" width="40" height="28" rx="10" fill="#6366f1" stroke="#e0e7ff" stroke-width="2.5"/>
+</svg>
